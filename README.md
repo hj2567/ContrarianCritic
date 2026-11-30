@@ -6,7 +6,7 @@ Unlike a conventional critic, The Contrarian favors overlooked artworks while di
 
 ## Project Demo
 
-![The Contrarian Demo](media/demo.gif)
+<img width="800" height="450" alt="demo" src="https://github.com/user-attachments/assets/cc8583d5-9ed4-4286-a20a-b766e3b8a8fc" />
 
 ## Recreation
 
