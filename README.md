@@ -56,7 +56,7 @@ The project uses the built-in button on GPIO 35, so no additional button is requ
 
 ### 3D Printing and Assembly
 
-1. Download the custom thumb-shaped servo horn and enclosure CAD files from this repository.
+1. Download the custom [Thumb Servo Horn](CAD/Thumb%20Servo%20Horn.stl) and [Enclosure](CAD/Enclosure.stl) CAD files from this repository.
 2. Export the models as STL files if necessary and 3D print both components.
 3. Secure the SG90 servo motor inside the enclosure.
 4. Attach the custom thumb-shaped servo horn to the motor.
